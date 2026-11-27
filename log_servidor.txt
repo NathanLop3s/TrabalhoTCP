@@ -1,0 +1,49 @@
+[2026-11-26 14:34:08] [servidor] [-] [INICIO] [OK] Chat na porta 5000, arquivos na porta 5001, pasta: C:\Users\Administrador\Desktop\Code\TrabalhoCristina\TrabalhoTCP\src\arquivos_servidor
+[2026-11-26 14:37:01] [127.0.0.1:50618] [-] [CONEXAO] [OK] Nova conexão de chat
+[2026-11-26 14:37:01] [127.0.0.1:50618] [T1] [LOGIN] [OK] Entrou no chat
+[2026-11-26 14:38:10] [192.168.18.243:65237] [-] [CONEXAO] [OK] Nova conexão de chat
+[2026-11-26 14:38:38] [192.168.18.243:65238] [-] [CONEXAO] [OK] Nova conexão de chat
+[2026-11-26 14:38:38] [192.168.18.243:65238] [T2] [LOGIN] [OK] Entrou no chat
+[2026-11-26 14:38:56] [192.168.18.243:65238] [T2] [MSG] [OK] teste
+[2026-11-26 14:39:16] [127.0.0.1:50618] [T1] [MSG] [OK] teste 2
+[2026-11-26 14:41:11] [127.0.0.1:50652] [-] [CONEXAO] [OK] Nova conexão de chat
+[2026-11-26 14:41:11] [127.0.0.1:50652] [T3] [LOGIN] [OK] Entrou no chat
+[2026-11-26 14:43:00] [127.0.0.1:50652] [T3] [DESCONEXAO] [ERRO] Conexão perdida (desconexão abrupta)
+[2026-11-26 14:43:01] [127.0.0.1:50618] [T1] [DESCONEXAO] [ERRO] Conexão perdida (desconexão abrupta)
+[2026-11-26 14:47:05] [servidor] [-] [INICIO] [OK] Chat na porta 5000, arquivos na porta 5001, pasta: C:\Users\Administrador\Desktop\Code\TrabalhoCristina\TrabalhoTCP\src\arquivos_servidor
+[2026-11-26 14:54:32] [servidor] [-] [INICIO] [OK] Chat na porta 5000, arquivos na porta 5001, pasta: C:\Users\Administrador\Desktop\Code\TrabalhoCristina\TrabalhoTCP\src\arquivos_servidor
+[2026-11-26 15:00:02] [192.168.18.100:50857] [-] [CONEXAO] [OK] Nova conexão de chat
+[2026-11-26 15:00:02] [192.168.18.100:50857] [Teste 1] [LOGIN] [OK] Entrou no chat
+[2026-11-26 15:00:41] [192.168.18.243:56319] [-] [CONEXAO] [OK] Nova conexão de chat
+[2026-11-26 15:00:41] [192.168.18.243:56319] [Teste 2] [LOGIN] [OK] Entrou no chat
+[2026-11-26 15:00:48] [192.168.18.243:56319] [Teste 2] [MSG] [OK] Mensagem
+[2026-11-26 15:00:56] [192.168.18.100:50857] [Teste 1] [MSG] [OK] Recebido
+[2026-11-26 15:01:10] [192.168.18.243:56324] [Teste 2] [UPLOAD] [INICIO] TCP.docx (25,1 KB)
+[2026-11-26 15:01:10] [192.168.18.243:56324] [Teste 2] [UPLOAD] [OK] TCP.docx salvo, 25724 bytes
+[2026-11-26 15:01:34] [192.168.18.100:50868] [Teste 1] [DOWNLOAD] [INICIO] TCP.docx (25,1 KB)
+[2026-11-26 15:01:34] [192.168.18.100:50868] [Teste 1] [DOWNLOAD] [OK] TCP.docx enviado, 25724 bytes
+[2026-11-26 15:05:01] [192.168.18.243:60432] [-] [CONEXAO] [OK] Nova conexão de chat
+[2026-11-26 15:05:01] [192.168.18.243:60432] [Teste 1] [LOGIN] [ERRO] Nickname duplicado, recusado
+[2026-11-26 15:05:07] [192.168.18.243:60433] [-] [CONEXAO] [OK] Nova conexão de chat
+[2026-11-26 15:05:07] [192.168.18.243:60433] [Teste] [LOGIN] [OK] Entrou no chat
+[2026-11-26 15:08:02] [servidor] [-] [INICIO] [OK] Chat na porta 5000, arquivos na porta 5001, pasta: C:\Users\Administrador\Desktop\Code\TrabalhoCristina\TrabalhoTCP\src\arquivos_servidor
+[2026-11-26 15:08:21] [127.0.0.1:50941] [-] [CONEXAO] [OK] Nova conexão de chat
+[2026-11-26 15:08:21] [127.0.0.1:50941] [Teste 1] [LOGIN] [OK] Entrou no chat
+[2026-11-26 15:08:54] [192.168.18.243:57993] [-] [CONEXAO] [OK] Nova conexão de chat
+[2026-11-26 15:08:54] [192.168.18.243:57993] [Teste 2] [LOGIN] [OK] Entrou no chat
+[2026-11-26 15:09:54] [127.0.0.1:50956] [Teste 1] [UPLOAD] [INICIO] MONITORAMENTO_DIARIO.xlsm (14,9 MB)
+[2026-11-26 15:09:54] [127.0.0.1:50956] [Teste 1] [UPLOAD] [OK] MONITORAMENTO_DIARIO.xlsm salvo, 15599822 bytes
+[2026-11-26 15:11:01] [192.168.18.243:50784] [Teste 2] [DOWNLOAD] [INICIO] MONITORAMENTO_DIARIO.xlsm (14,9 MB)
+[2026-11-26 15:11:02] [192.168.18.243:57993] [Teste 2] [LOGOUT] [OK] Saiu do chat
+[2026-11-26 15:11:02] [192.168.18.243:50784] [Teste 2] [DOWNLOAD] [ERRO] MONITORAMENTO_DIARIO.xlsm interrompido (cliente desconectou)
+[2026-11-26 15:12:17] [192.168.18.243:58560] [-] [CONEXAO] [OK] Nova conexão de chat
+[2026-11-26 15:12:17] [192.168.18.243:58560] [Teste 2] [LOGIN] [OK] Entrou no chat
+[2026-11-26 15:12:28] [192.168.18.243:58561] [Teste 2] [DOWNLOAD] [INICIO] MONITORAMENTO_DIARIO.xlsm (14,9 MB)
+[2026-11-26 15:12:28] [192.168.18.243:58560] [Teste 2] [LOGOUT] [OK] Saiu do chat
+[2026-11-26 15:12:29] [192.168.18.243:58561] [Teste 2] [DOWNLOAD] [ERRO] MONITORAMENTO_DIARIO.xlsm interrompido (cliente desconectou)
+[2026-11-26 15:13:18] [192.168.18.243:58137] [-] [CONEXAO] [OK] Nova conexão de chat
+[2026-11-26 15:13:18] [192.168.18.243:58137] [Teste 2] [LOGIN] [OK] Entrou no chat
+[2026-11-26 15:13:24] [192.168.18.243:58138] [Teste 2] [DOWNLOAD] [INICIO] MONITORAMENTO_DIARIO.xlsm (14,9 MB)
+[2026-11-26 15:13:24] [192.168.18.243:58137] [Teste 2] [LOGOUT] [OK] Saiu do chat
+[2026-11-26 15:13:24] [192.168.18.243:58138] [Teste 2] [DOWNLOAD] [ERRO] MONITORAMENTO_DIARIO.xlsm interrompido (cliente desconectou)
+[2026-11-26 15:15:13] [127.0.0.1:50941] [Teste 1] [LOGOUT] [OK] Saiu do chat
